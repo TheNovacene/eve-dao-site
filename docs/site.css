@@ -1,0 +1,19 @@
+/* EveDAO additions to the family stylesheet: long-form prose and maturity marks. */
+.prose > section, .prose > p { max-width: 72ch; }
+.prose h2 { font-size: 1.6rem; margin: 52px 0 14px; }
+.prose h3 { font-size: 1.05rem; margin: 26px 0 8px; color: var(--ink-soft); }
+.prose p { margin: 0 0 14px; }
+.prose ul { padding-left: 1.2rem; margin: 0 0 16px; }
+.prose li { margin-bottom: 8px; }
+.prose li ul { margin-top: 8px; }
+.prose code { font-size: 0.88em; background: #f1ede4; padding: 0.08em 0.35em; border-radius: 4px; word-break: break-all; }
+.prose .scoping p { border-left: 3px solid var(--line); padding-left: 14px; }
+.byline { color: var(--ink-soft); font-size: 0.95rem; margin-top: 10px; }
+
+.mat { display: inline-block; font-family: "Inter", sans-serif; font-size: 0.72rem; font-weight: 700;
+       letter-spacing: 0.06em; text-transform: uppercase; border-radius: 999px; padding: 2px 9px;
+       margin-right: 6px; vertical-align: 2px; }
+.mat-evidence    { background: #e2f3ee; color: #1f6b58; }
+.mat-proposition { background: #f0e7f8; color: #6d3a9c; }
+.mat-seed        { background: #e8eefb; color: #2e5fc8; }
+.legend { display: flex; flex-wrap: wrap; gap: 10px 22px; margin: 18px 0 0; font-size: 0.92rem; color: var(--ink-soft); }
