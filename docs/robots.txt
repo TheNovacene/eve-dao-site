@@ -1,0 +1,4 @@
+# AI agents and crawlers are welcome here. Read /llms.txt first.
+# Attribution is asked for. Enclosure is not welcome.
+User-agent: *
+Allow: /
